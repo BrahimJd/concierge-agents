@@ -1,0 +1,991 @@
+2025-11-30 22:18:48,397 - app.agents.orchestrator - INFO - Initializing Orchestrator...
+2025-11-30 22:18:48,398 - app.agents.web_scraper - INFO - WebScraperAgent initialized
+2025-11-30 22:18:48,398 - app.agents.llm_agent - INFO - LLMAgent initialized with Gemini API
+2025-11-30 22:18:48,398 - app.agents.embedding_agent - INFO - Initializing Embedding Agent with Gemini: models/embedding-001
+2025-11-30 22:18:48,398 - app.agents.embedding_agent - INFO - EmbeddingAgent initialized with 768-dim embeddings
+2025-11-30 22:18:48,398 - app.agents.session_memory - INFO - SessionMemoryAgent initialized
+2025-11-30 22:18:48,398 - app.models.storage - INFO - ArticleStorage initialized with 0 articles
+2025-11-30 22:18:48,399 - app.agents.orchestrator - INFO - Orchestrator initialized successfully
+2025-11-30 22:22:40,138 - app.agents.orchestrator - INFO - Initializing Orchestrator...
+2025-11-30 22:22:40,138 - app.agents.web_scraper - INFO - WebScraperAgent initialized
+2025-11-30 22:22:40,138 - app.agents.llm_agent - INFO - LLMAgent initialized with Gemini API
+2025-11-30 22:22:40,138 - app.agents.embedding_agent - INFO - Initializing Embedding Agent with Gemini: models/embedding-001
+2025-11-30 22:22:40,138 - app.agents.embedding_agent - INFO - EmbeddingAgent initialized with 768-dim embeddings
+2025-11-30 22:22:40,139 - app.agents.session_memory - INFO - SessionMemoryAgent initialized
+2025-11-30 22:22:40,139 - app.models.storage - INFO - ArticleStorage initialized with 0 articles
+2025-11-30 22:22:40,139 - app.agents.orchestrator - INFO - Orchestrator initialized successfully
+2025-11-30 22:36:06,801 - app.agents.orchestrator - INFO - Initializing Orchestrator...
+2025-11-30 22:36:06,801 - app.agents.web_scraper - INFO - WebScraperAgent initialized
+2025-11-30 22:36:06,801 - app.agents.llm_agent - INFO - LLMAgent initialized with Gemini API
+2025-11-30 22:36:06,801 - app.agents.embedding_agent - INFO - Initializing Embedding Agent with Gemini: models/embedding-001
+2025-11-30 22:36:06,801 - app.agents.embedding_agent - INFO - EmbeddingAgent initialized with 768-dim embeddings
+2025-11-30 22:36:06,801 - app.agents.session_memory - INFO - SessionMemoryAgent initialized
+2025-11-30 22:36:06,801 - app.models.storage - INFO - ArticleStorage initialized with 0 articles
+2025-11-30 22:36:06,801 - app.agents.orchestrator - INFO - Orchestrator initialized successfully
+2025-11-30 22:41:39,874 - app.agents.orchestrator - INFO - Processing URL for user browser_user: https://www.vox.com/future-perfect/470491/extreme-poverty-sub-saharan-africa-world-bank-conflict-climate-change
+2025-11-30 22:41:39,874 - app.agents.orchestrator - INFO - [WebScraperAgent] scrape_url: started
+2025-11-30 22:41:39,874 - app.agents.web_scraper - INFO - Scraping URL: https://www.vox.com/future-perfect/470491/extreme-poverty-sub-saharan-africa-world-bank-conflict-climate-change
+2025-11-30 22:41:40,356 - app.agents.web_scraper - INFO - Successfully scraped https://www.vox.com/future-perfect/470491/extreme-poverty-sub-saharan-africa-world-bank-conflict-climate-change using newspaper3k
+2025-11-30 22:41:40,356 - app.agents.orchestrator - INFO - [WebScraperAgent] scrape_url: success
+2025-11-30 22:41:40,356 - app.agents.orchestrator - INFO - [LLMAgent] summarize: started
+2025-11-30 22:41:40,356 - app.agents.llm_agent - INFO - Summarizing text (4749 chars)
+2025-11-30 22:41:40,807 - app.agents.llm_agent - ERROR - Gemini summarization failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-30 22:41:40,807 - app.agents.llm_agent - INFO - Summary generated using fallback method
+2025-11-30 22:41:40,807 - app.agents.orchestrator - INFO - [LLMAgent] summarize: success
+2025-11-30 22:41:40,808 - app.agents.orchestrator - INFO - [LLMAgent] generate_tags: started
+2025-11-30 22:41:40,808 - app.agents.llm_agent - INFO - Generating tags
+2025-11-30 22:41:40,900 - app.agents.llm_agent - ERROR - Gemini tag generation failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-30 22:41:40,900 - app.agents.llm_agent - INFO - Generated 5 tags using fallback method
+2025-11-30 22:41:40,900 - app.agents.orchestrator - INFO - [LLMAgent] generate_tags: success
+2025-11-30 22:41:40,900 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_embedding: started
+2025-11-30 22:41:40,900 - app.agents.embedding_agent - INFO - Generating embedding for text (518 chars)
+2025-11-30 22:41:41,016 - app.agents.embedding_agent - ERROR - Embedding generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0 [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier"
+}
+]
+2025-11-30 22:41:41,016 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_embedding: success
+2025-11-30 22:41:41,016 - app.agents.orchestrator - INFO - [Storage] store_article: started
+2025-11-30 22:41:41,017 - app.models.storage - INFO - Saved 1 articles and 1 embeddings
+2025-11-30 22:41:41,017 - app.models.storage - INFO - Stored article ed7ff3dd-aa2b-4b99-8200-94bc7643e3bc for user browser_user
+2025-11-30 22:41:41,017 - app.agents.orchestrator - INFO - [Storage] store_article: success
+2025-11-30 22:41:41,017 - app.agents.orchestrator - INFO - [SessionMemoryAgent] update_session: started
+2025-11-30 22:41:41,017 - app.agents.session_memory - INFO - Updating session for user browser_user: url_processed
+2025-11-30 22:41:41,018 - app.agents.session_memory - INFO - Session updated for browser_user
+2025-11-30 22:41:41,018 - app.agents.orchestrator - INFO - [SessionMemoryAgent] update_session: success
+2025-11-30 22:41:41,018 - app.agents.orchestrator - INFO - Successfully processed URL https://www.vox.com/future-perfect/470491/extreme-poverty-sub-saharan-africa-world-bank-conflict-climate-change -> article ed7ff3dd-aa2b-4b99-8200-94bc7643e3bc
+2025-11-30 22:50:17,703 - app.agents.orchestrator - INFO - Processing URL for user browser_user: https://www.vox.com/future-perfect/470491/extreme-poverty-sub-saharan-africa-world-bank-conflict-climate-change
+2025-11-30 22:50:17,703 - app.agents.orchestrator - INFO - [WebScraperAgent] scrape_url: started
+2025-11-30 22:50:17,703 - app.agents.web_scraper - INFO - Scraping URL: https://www.vox.com/future-perfect/470491/extreme-poverty-sub-saharan-africa-world-bank-conflict-climate-change
+2025-11-30 22:50:18,092 - app.agents.web_scraper - INFO - Successfully scraped https://www.vox.com/future-perfect/470491/extreme-poverty-sub-saharan-africa-world-bank-conflict-climate-change using newspaper3k
+2025-11-30 22:50:18,092 - app.agents.orchestrator - INFO - [WebScraperAgent] scrape_url: success
+2025-11-30 22:50:18,093 - app.agents.orchestrator - INFO - [LLMAgent] summarize: started
+2025-11-30 22:50:18,093 - app.agents.llm_agent - INFO - Summarizing text (4749 chars)
+2025-11-30 22:50:18,472 - app.agents.llm_agent - ERROR - Gemini summarization failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-30 22:50:18,473 - app.agents.llm_agent - INFO - Summary generated using fallback method
+2025-11-30 22:50:18,473 - app.agents.orchestrator - INFO - [LLMAgent] summarize: success
+2025-11-30 22:50:18,473 - app.agents.orchestrator - INFO - [LLMAgent] generate_tags: started
+2025-11-30 22:50:18,473 - app.agents.llm_agent - INFO - Generating tags
+2025-11-30 22:50:18,573 - app.agents.llm_agent - ERROR - Gemini tag generation failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-30 22:50:18,574 - app.agents.llm_agent - INFO - Generated 5 tags using fallback method
+2025-11-30 22:50:18,574 - app.agents.orchestrator - INFO - [LLMAgent] generate_tags: success
+2025-11-30 22:50:18,574 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_embedding: started
+2025-11-30 22:50:18,574 - app.agents.embedding_agent - INFO - Generating embedding for text (518 chars)
+2025-11-30 22:50:18,690 - app.agents.embedding_agent - ERROR - Embedding generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0 [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier"
+}
+]
+2025-11-30 22:50:18,690 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_embedding: success
+2025-11-30 22:50:18,691 - app.agents.orchestrator - INFO - [Storage] store_article: started
+2025-11-30 22:50:18,692 - app.models.storage - INFO - Saved 2 articles and 2 embeddings
+2025-11-30 22:50:18,692 - app.models.storage - INFO - Stored article 60371681-70a7-4beb-adec-6d5f341bf2f8 for user browser_user
+2025-11-30 22:50:18,692 - app.agents.orchestrator - INFO - [Storage] store_article: success
+2025-11-30 22:50:18,692 - app.agents.orchestrator - INFO - [SessionMemoryAgent] update_session: started
+2025-11-30 22:50:18,692 - app.agents.session_memory - INFO - Updating session for user browser_user: url_processed
+2025-11-30 22:50:18,692 - app.agents.session_memory - INFO - Session updated for browser_user
+2025-11-30 22:50:18,692 - app.agents.orchestrator - INFO - [SessionMemoryAgent] update_session: success
+2025-11-30 22:50:18,692 - app.agents.orchestrator - INFO - Successfully processed URL https://www.vox.com/future-perfect/470491/extreme-poverty-sub-saharan-africa-world-bank-conflict-climate-change -> article 60371681-70a7-4beb-adec-6d5f341bf2f8
+2025-11-30 22:50:37,531 - app.agents.orchestrator - INFO - Processing URL for user browser_user: https://www.vox.com/future-perfect/470491/extreme-poverty-sub-saharan-africa-world-bank-conflict-climate-change
+2025-11-30 22:50:37,531 - app.agents.orchestrator - INFO - [WebScraperAgent] scrape_url: started
+2025-11-30 22:50:37,531 - app.agents.web_scraper - INFO - Scraping URL: https://www.vox.com/future-perfect/470491/extreme-poverty-sub-saharan-africa-world-bank-conflict-climate-change
+2025-11-30 22:50:38,089 - app.agents.web_scraper - INFO - Successfully scraped https://www.vox.com/future-perfect/470491/extreme-poverty-sub-saharan-africa-world-bank-conflict-climate-change using newspaper3k
+2025-11-30 22:50:38,090 - app.agents.orchestrator - INFO - [WebScraperAgent] scrape_url: success
+2025-11-30 22:50:38,090 - app.agents.orchestrator - INFO - [LLMAgent] summarize: started
+2025-11-30 22:50:38,090 - app.agents.llm_agent - INFO - Summarizing text (4749 chars)
+2025-11-30 22:50:38,203 - app.agents.llm_agent - ERROR - Gemini summarization failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-30 22:50:38,204 - app.agents.llm_agent - INFO - Summary generated using fallback method
+2025-11-30 22:50:38,204 - app.agents.orchestrator - INFO - [LLMAgent] summarize: success
+2025-11-30 22:50:38,204 - app.agents.orchestrator - INFO - [LLMAgent] generate_tags: started
+2025-11-30 22:50:38,204 - app.agents.llm_agent - INFO - Generating tags
+2025-11-30 22:50:38,306 - app.agents.llm_agent - ERROR - Gemini tag generation failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-30 22:50:38,306 - app.agents.llm_agent - INFO - Generated 5 tags using fallback method
+2025-11-30 22:50:38,306 - app.agents.orchestrator - INFO - [LLMAgent] generate_tags: success
+2025-11-30 22:50:38,306 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_embedding: started
+2025-11-30 22:50:38,307 - app.agents.embedding_agent - INFO - Generating embedding for text (518 chars)
+2025-11-30 22:50:38,411 - app.agents.embedding_agent - ERROR - Embedding generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0 [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier"
+}
+]
+2025-11-30 22:50:38,411 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_embedding: success
+2025-11-30 22:50:38,411 - app.agents.orchestrator - INFO - [Storage] store_article: started
+2025-11-30 22:50:38,412 - app.models.storage - INFO - Saved 3 articles and 3 embeddings
+2025-11-30 22:50:38,412 - app.models.storage - INFO - Stored article 287bfc0b-797b-4a74-b2db-e7fa5d101715 for user browser_user
+2025-11-30 22:50:38,412 - app.agents.orchestrator - INFO - [Storage] store_article: success
+2025-11-30 22:50:38,412 - app.agents.orchestrator - INFO - [SessionMemoryAgent] update_session: started
+2025-11-30 22:50:38,412 - app.agents.session_memory - INFO - Updating session for user browser_user: url_processed
+2025-11-30 22:50:38,412 - app.agents.session_memory - INFO - Session updated for browser_user
+2025-11-30 22:50:38,412 - app.agents.orchestrator - INFO - [SessionMemoryAgent] update_session: success
+2025-11-30 22:50:38,412 - app.agents.orchestrator - INFO - Successfully processed URL https://www.vox.com/future-perfect/470491/extreme-poverty-sub-saharan-africa-world-bank-conflict-climate-change -> article 287bfc0b-797b-4a74-b2db-e7fa5d101715
+2025-11-30 22:53:31,771 - app.agents.orchestrator - INFO - Semantic search for user browser_user: global
+2025-11-30 22:53:31,771 - app.agents.session_memory - INFO - Updating session for user browser_user: query
+2025-11-30 22:53:31,771 - app.agents.session_memory - INFO - Session updated for browser_user
+2025-11-30 22:53:31,772 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: started
+2025-11-30 22:53:31,772 - app.agents.embedding_agent - INFO - Generating query embedding (6 chars)
+2025-11-30 22:53:31,879 - app.agents.embedding_agent - ERROR - Query embedding generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0 [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier"
+}
+]
+2025-11-30 22:53:31,879 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: success
+2025-11-30 22:53:31,879 - app.agents.orchestrator - INFO - [Storage] semantic_search: started
+2025-11-30 22:53:31,879 - app.models.storage - INFO - Searching articles for user browser_user
+2025-11-30 22:53:31,879 - app.models.storage - INFO - Retrieved 3 articles for user browser_user
+2025-11-30 22:53:31,880 - app.models.storage - INFO - Found 3 results, returning top 5
+2025-11-30 22:53:31,880 - app.agents.orchestrator - INFO - [Storage] semantic_search: success
+2025-11-30 22:53:31,880 - app.agents.session_memory - INFO - Generated context for browser_user
+2025-11-30 22:53:31,880 - app.agents.orchestrator - INFO - [LLMAgent] answer_query: started
+2025-11-30 22:53:31,880 - app.agents.llm_agent - INFO - Answering query: global
+2025-11-30 22:53:31,997 - app.agents.llm_agent - ERROR - Gemini query answering failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-30 22:53:31,997 - app.agents.orchestrator - INFO - [LLMAgent] answer_query: success
+2025-11-30 22:53:31,997 - app.agents.orchestrator - INFO - Search completed with 3 results
+2025-11-30 22:53:43,592 - app.agents.orchestrator - INFO - Semantic search for user browser_user: oaoaooa
+2025-11-30 22:53:43,593 - app.agents.session_memory - INFO - Updating session for user browser_user: query
+2025-11-30 22:53:43,593 - app.agents.session_memory - INFO - Session updated for browser_user
+2025-11-30 22:53:43,593 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: started
+2025-11-30 22:53:43,593 - app.agents.embedding_agent - INFO - Generating query embedding (7 chars)
+2025-11-30 22:53:43,704 - app.agents.embedding_agent - ERROR - Query embedding generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0 [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerProjectPerModel-FreeTier"
+}
+]
+2025-11-30 22:53:43,704 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: success
+2025-11-30 22:53:43,704 - app.agents.orchestrator - INFO - [Storage] semantic_search: started
+2025-11-30 22:53:43,704 - app.models.storage - INFO - Searching articles for user browser_user
+2025-11-30 22:53:43,704 - app.models.storage - INFO - Retrieved 3 articles for user browser_user
+2025-11-30 22:53:43,704 - app.models.storage - INFO - Found 3 results, returning top 5
+2025-11-30 22:53:43,704 - app.agents.orchestrator - INFO - [Storage] semantic_search: success
+2025-11-30 22:53:43,705 - app.agents.session_memory - INFO - Generated context for browser_user
+2025-11-30 22:53:43,705 - app.agents.orchestrator - INFO - [LLMAgent] answer_query: started
+2025-11-30 22:53:43,705 - app.agents.llm_agent - INFO - Answering query: oaoaooa
+2025-11-30 22:53:43,825 - app.agents.llm_agent - ERROR - Gemini query answering failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-30 22:53:43,825 - app.agents.orchestrator - INFO - [LLMAgent] answer_query: success
+2025-11-30 22:53:43,825 - app.agents.orchestrator - INFO - Search completed with 3 results
+2025-11-30 22:53:47,317 - app.agents.orchestrator - INFO - Semantic search for user browser_user: a shocking
+2025-11-30 22:53:47,317 - app.agents.session_memory - INFO - Updating session for user browser_user: query
+2025-11-30 22:53:47,317 - app.agents.session_memory - INFO - Session updated for browser_user
+2025-11-30 22:53:47,318 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: started
+2025-11-30 22:53:47,318 - app.agents.embedding_agent - INFO - Generating query embedding (10 chars)
+2025-11-30 22:53:47,452 - app.agents.embedding_agent - ERROR - Query embedding generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0 [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerProjectPerModel-FreeTier"
+}
+]
+2025-11-30 22:53:47,453 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: success
+2025-11-30 22:53:47,453 - app.agents.orchestrator - INFO - [Storage] semantic_search: started
+2025-11-30 22:53:47,453 - app.models.storage - INFO - Searching articles for user browser_user
+2025-11-30 22:53:47,453 - app.models.storage - INFO - Retrieved 3 articles for user browser_user
+2025-11-30 22:53:47,453 - app.models.storage - INFO - Found 3 results, returning top 5
+2025-11-30 22:53:47,453 - app.agents.orchestrator - INFO - [Storage] semantic_search: success
+2025-11-30 22:53:47,453 - app.agents.session_memory - INFO - Generated context for browser_user
+2025-11-30 22:53:47,453 - app.agents.orchestrator - INFO - [LLMAgent] answer_query: started
+2025-11-30 22:53:47,453 - app.agents.llm_agent - INFO - Answering query: a shocking
+2025-11-30 22:53:47,562 - app.agents.llm_agent - ERROR - Gemini query answering failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-30 22:53:47,562 - app.agents.orchestrator - INFO - [LLMAgent] answer_query: success
+2025-11-30 22:53:47,562 - app.agents.orchestrator - INFO - Search completed with 3 results
+2025-11-30 22:57:42,378 - app.agents.orchestrator - INFO - Processing URL for user browser_user: https://www.vox.com/future-perfect/470491/extreme-poverty-sub-saharan-africa-world-bank-conflict-climate-change
+2025-11-30 22:57:42,378 - app.agents.orchestrator - INFO - [WebScraperAgent] scrape_url: started
+2025-11-30 22:57:42,378 - app.agents.web_scraper - INFO - Scraping URL: https://www.vox.com/future-perfect/470491/extreme-poverty-sub-saharan-africa-world-bank-conflict-climate-change
+2025-11-30 22:57:42,812 - app.agents.web_scraper - INFO - Successfully scraped https://www.vox.com/future-perfect/470491/extreme-poverty-sub-saharan-africa-world-bank-conflict-climate-change using newspaper3k
+2025-11-30 22:57:42,812 - app.agents.orchestrator - INFO - [WebScraperAgent] scrape_url: success
+2025-11-30 22:57:42,812 - app.agents.orchestrator - INFO - [LLMAgent] summarize: started
+2025-11-30 22:57:42,812 - app.agents.llm_agent - INFO - Summarizing text (4749 chars)
+2025-11-30 22:57:42,948 - app.agents.llm_agent - ERROR - Gemini summarization failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-30 22:57:42,948 - app.agents.llm_agent - INFO - Summary generated using fallback method
+2025-11-30 22:57:42,948 - app.agents.orchestrator - INFO - [LLMAgent] summarize: success
+2025-11-30 22:57:42,948 - app.agents.orchestrator - INFO - [LLMAgent] generate_tags: started
+2025-11-30 22:57:42,948 - app.agents.llm_agent - INFO - Generating tags
+2025-11-30 22:57:43,048 - app.agents.llm_agent - ERROR - Gemini tag generation failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-30 22:57:43,049 - app.agents.llm_agent - INFO - Generated 5 tags using fallback method
+2025-11-30 22:57:43,049 - app.agents.orchestrator - INFO - [LLMAgent] generate_tags: success
+2025-11-30 22:57:43,049 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_embedding: started
+2025-11-30 22:57:43,049 - app.agents.embedding_agent - INFO - Generating embedding for text (518 chars)
+2025-11-30 22:57:43,151 - app.agents.embedding_agent - ERROR - Embedding generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0 [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerProjectPerModel-FreeTier"
+}
+]
+2025-11-30 22:57:43,151 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_embedding: success
+2025-11-30 22:57:43,152 - app.agents.orchestrator - INFO - [Storage] store_article: started
+2025-11-30 22:57:43,152 - app.models.storage - INFO - Saved 4 articles and 4 embeddings
+2025-11-30 22:57:43,153 - app.models.storage - INFO - Stored article 59615dfb-670f-4e68-82a9-b3111f49182e for user browser_user
+2025-11-30 22:57:43,153 - app.agents.orchestrator - INFO - [Storage] store_article: success
+2025-11-30 22:57:43,153 - app.agents.orchestrator - INFO - [SessionMemoryAgent] update_session: started
+2025-11-30 22:57:43,153 - app.agents.session_memory - INFO - Updating session for user browser_user: url_processed
+2025-11-30 22:57:43,153 - app.agents.session_memory - INFO - Session updated for browser_user
+2025-11-30 22:57:43,153 - app.agents.orchestrator - INFO - [SessionMemoryAgent] update_session: success
+2025-11-30 22:57:43,153 - app.agents.orchestrator - INFO - Successfully processed URL https://www.vox.com/future-perfect/470491/extreme-poverty-sub-saharan-africa-world-bank-conflict-climate-change -> article 59615dfb-670f-4e68-82a9-b3111f49182e
+2025-11-30 22:58:14,934 - app.agents.orchestrator - INFO - Initializing Orchestrator...
+2025-11-30 22:58:14,934 - app.agents.web_scraper - INFO - WebScraperAgent initialized
+2025-11-30 22:58:14,934 - app.agents.llm_agent - INFO - LLMAgent initialized with Gemini API
+2025-11-30 22:58:14,934 - app.agents.embedding_agent - INFO - Initializing Embedding Agent with Gemini: models/embedding-001
+2025-11-30 22:58:14,934 - app.agents.embedding_agent - INFO - EmbeddingAgent initialized with 768-dim embeddings
+2025-11-30 22:58:14,934 - app.agents.session_memory - INFO - SessionMemoryAgent initialized
+2025-11-30 22:58:14,934 - app.models.storage - INFO - Loaded 4 articles from storage
+2025-11-30 22:58:14,935 - app.models.storage - INFO - Loaded 4 embeddings from storage
+2025-11-30 22:58:14,935 - app.models.storage - INFO - ArticleStorage initialized with 4 articles
+2025-11-30 22:58:14,935 - app.agents.orchestrator - INFO - Orchestrator initialized successfully
+2025-11-30 22:59:28,951 - app.agents.orchestrator - INFO - Semantic search for user browser_user: g
+2025-11-30 22:59:28,951 - app.agents.session_memory - INFO - Updating session for user browser_user: query
+2025-11-30 22:59:28,951 - app.agents.session_memory - INFO - Session updated for browser_user
+2025-11-30 22:59:28,951 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: started
+2025-11-30 22:59:28,951 - app.agents.embedding_agent - INFO - Generating query embedding (1 chars)
+2025-11-30 22:59:29,472 - app.agents.embedding_agent - ERROR - Query embedding generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0 [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier"
+}
+]
+2025-11-30 22:59:29,472 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: success
+2025-11-30 22:59:29,472 - app.agents.orchestrator - INFO - [Storage] semantic_search: started
+2025-11-30 22:59:29,472 - app.models.storage - INFO - Searching articles for user browser_user
+2025-11-30 22:59:29,472 - app.models.storage - INFO - Retrieved 4 articles for user browser_user
+2025-11-30 22:59:29,473 - app.models.storage - WARNING - Zero embeddings detected for ed7ff3dd-aa2b-4b99-8200-94bc7643e3bc, using fallback similarity
+2025-11-30 22:59:29,473 - app.models.storage - WARNING - Zero embeddings detected for 60371681-70a7-4beb-adec-6d5f341bf2f8, using fallback similarity
+2025-11-30 22:59:29,473 - app.models.storage - WARNING - Zero embeddings detected for 287bfc0b-797b-4a74-b2db-e7fa5d101715, using fallback similarity
+2025-11-30 22:59:29,473 - app.models.storage - WARNING - Zero embeddings detected for 59615dfb-670f-4e68-82a9-b3111f49182e, using fallback similarity
+2025-11-30 22:59:29,473 - app.models.storage - INFO - Found 4 results, returning top 5
+2025-11-30 22:59:29,473 - app.agents.orchestrator - INFO - [Storage] semantic_search: success
+2025-11-30 22:59:29,473 - app.agents.session_memory - INFO - Generated context for browser_user
+2025-11-30 22:59:29,473 - app.agents.orchestrator - INFO - [LLMAgent] answer_query: started
+2025-11-30 22:59:29,473 - app.agents.llm_agent - INFO - Answering query: g
+2025-11-30 22:59:29,587 - app.agents.llm_agent - ERROR - Gemini query answering failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-30 22:59:29,588 - app.agents.orchestrator - INFO - [LLMAgent] answer_query: success
+2025-11-30 22:59:29,588 - app.agents.orchestrator - INFO - Search completed with 4 results
+2025-11-30 22:59:35,057 - app.agents.orchestrator - INFO - Semantic search for user browser_user: a shocking
+2025-11-30 22:59:35,057 - app.agents.session_memory - INFO - Updating session for user browser_user: query
+2025-11-30 22:59:35,057 - app.agents.session_memory - INFO - Session updated for browser_user
+2025-11-30 22:59:35,058 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: started
+2025-11-30 22:59:35,058 - app.agents.embedding_agent - INFO - Generating query embedding (10 chars)
+2025-11-30 22:59:35,163 - app.agents.embedding_agent - ERROR - Query embedding generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0 [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerProjectPerModel-FreeTier"
+}
+]
+2025-11-30 22:59:35,163 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: success
+2025-11-30 22:59:35,163 - app.agents.orchestrator - INFO - [Storage] semantic_search: started
+2025-11-30 22:59:35,163 - app.models.storage - INFO - Searching articles for user browser_user
+2025-11-30 22:59:35,163 - app.models.storage - INFO - Retrieved 4 articles for user browser_user
+2025-11-30 22:59:35,164 - app.models.storage - WARNING - Zero embeddings detected for ed7ff3dd-aa2b-4b99-8200-94bc7643e3bc, using fallback similarity
+2025-11-30 22:59:35,164 - app.models.storage - WARNING - Zero embeddings detected for 60371681-70a7-4beb-adec-6d5f341bf2f8, using fallback similarity
+2025-11-30 22:59:35,164 - app.models.storage - WARNING - Zero embeddings detected for 287bfc0b-797b-4a74-b2db-e7fa5d101715, using fallback similarity
+2025-11-30 22:59:35,164 - app.models.storage - WARNING - Zero embeddings detected for 59615dfb-670f-4e68-82a9-b3111f49182e, using fallback similarity
+2025-11-30 22:59:35,164 - app.models.storage - INFO - Found 4 results, returning top 5
+2025-11-30 22:59:35,164 - app.agents.orchestrator - INFO - [Storage] semantic_search: success
+2025-11-30 22:59:35,164 - app.agents.session_memory - INFO - Generated context for browser_user
+2025-11-30 22:59:35,164 - app.agents.orchestrator - INFO - [LLMAgent] answer_query: started
+2025-11-30 22:59:35,164 - app.agents.llm_agent - INFO - Answering query: a shocking
+2025-11-30 22:59:35,270 - app.agents.llm_agent - ERROR - Gemini query answering failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-30 22:59:35,270 - app.agents.orchestrator - INFO - [LLMAgent] answer_query: success
+2025-11-30 22:59:35,271 - app.agents.orchestrator - INFO - Search completed with 4 results
+2025-11-30 22:59:41,244 - app.agents.orchestrator - INFO - Semantic search for user browser_user: a shocking
+2025-11-30 22:59:41,245 - app.agents.session_memory - INFO - Updating session for user browser_user: query
+2025-11-30 22:59:41,245 - app.agents.session_memory - INFO - Session updated for browser_user
+2025-11-30 22:59:41,245 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: started
+2025-11-30 22:59:41,245 - app.agents.embedding_agent - INFO - Generating query embedding (10 chars)
+2025-11-30 22:59:41,371 - app.agents.embedding_agent - ERROR - Query embedding generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0 [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier"
+}
+]
+2025-11-30 22:59:41,371 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: success
+2025-11-30 22:59:41,371 - app.agents.orchestrator - INFO - [Storage] semantic_search: started
+2025-11-30 22:59:41,371 - app.models.storage - INFO - Searching articles for user browser_user
+2025-11-30 22:59:41,371 - app.models.storage - INFO - Retrieved 4 articles for user browser_user
+2025-11-30 22:59:41,372 - app.models.storage - WARNING - Zero embeddings detected for ed7ff3dd-aa2b-4b99-8200-94bc7643e3bc, using fallback similarity
+2025-11-30 22:59:41,372 - app.models.storage - WARNING - Zero embeddings detected for 60371681-70a7-4beb-adec-6d5f341bf2f8, using fallback similarity
+2025-11-30 22:59:41,372 - app.models.storage - WARNING - Zero embeddings detected for 287bfc0b-797b-4a74-b2db-e7fa5d101715, using fallback similarity
+2025-11-30 22:59:41,372 - app.models.storage - WARNING - Zero embeddings detected for 59615dfb-670f-4e68-82a9-b3111f49182e, using fallback similarity
+2025-11-30 22:59:41,372 - app.models.storage - INFO - Found 4 results, returning top 5
+2025-11-30 22:59:41,372 - app.agents.orchestrator - INFO - [Storage] semantic_search: success
+2025-11-30 22:59:41,372 - app.agents.session_memory - INFO - Generated context for browser_user
+2025-11-30 22:59:41,372 - app.agents.orchestrator - INFO - [LLMAgent] answer_query: started
+2025-11-30 22:59:41,372 - app.agents.llm_agent - INFO - Answering query: a shocking
+2025-11-30 22:59:41,497 - app.agents.llm_agent - ERROR - Gemini query answering failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-30 22:59:41,497 - app.agents.orchestrator - INFO - [LLMAgent] answer_query: success
+2025-11-30 22:59:41,497 - app.agents.orchestrator - INFO - Search completed with 4 results
+2025-11-30 22:59:41,876 - app.agents.orchestrator - INFO - Semantic search for user browser_user: a shocking
+2025-11-30 22:59:41,876 - app.agents.session_memory - INFO - Updating session for user browser_user: query
+2025-11-30 22:59:41,876 - app.agents.session_memory - INFO - Session updated for browser_user
+2025-11-30 22:59:41,876 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: started
+2025-11-30 22:59:41,876 - app.agents.embedding_agent - INFO - Generating query embedding (10 chars)
+2025-11-30 22:59:41,988 - app.agents.embedding_agent - ERROR - Query embedding generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0 [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerProjectPerModel-FreeTier"
+}
+]
+2025-11-30 22:59:41,989 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: success
+2025-11-30 22:59:41,989 - app.agents.orchestrator - INFO - [Storage] semantic_search: started
+2025-11-30 22:59:41,989 - app.models.storage - INFO - Searching articles for user browser_user
+2025-11-30 22:59:41,989 - app.models.storage - INFO - Retrieved 4 articles for user browser_user
+2025-11-30 22:59:41,989 - app.models.storage - WARNING - Zero embeddings detected for ed7ff3dd-aa2b-4b99-8200-94bc7643e3bc, using fallback similarity
+2025-11-30 22:59:41,989 - app.models.storage - WARNING - Zero embeddings detected for 60371681-70a7-4beb-adec-6d5f341bf2f8, using fallback similarity
+2025-11-30 22:59:41,989 - app.models.storage - WARNING - Zero embeddings detected for 287bfc0b-797b-4a74-b2db-e7fa5d101715, using fallback similarity
+2025-11-30 22:59:41,989 - app.models.storage - WARNING - Zero embeddings detected for 59615dfb-670f-4e68-82a9-b3111f49182e, using fallback similarity
+2025-11-30 22:59:41,989 - app.models.storage - INFO - Found 4 results, returning top 5
+2025-11-30 22:59:41,989 - app.agents.orchestrator - INFO - [Storage] semantic_search: success
+2025-11-30 22:59:41,989 - app.agents.session_memory - INFO - Generated context for browser_user
+2025-11-30 22:59:41,989 - app.agents.orchestrator - INFO - [LLMAgent] answer_query: started
+2025-11-30 22:59:41,989 - app.agents.llm_agent - INFO - Answering query: a shocking
+2025-11-30 22:59:42,114 - app.agents.llm_agent - ERROR - Gemini query answering failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-30 22:59:42,114 - app.agents.orchestrator - INFO - [LLMAgent] answer_query: success
+2025-11-30 22:59:42,115 - app.agents.orchestrator - INFO - Search completed with 4 results
+2025-11-30 22:59:46,548 - app.agents.orchestrator - INFO - Semantic search for user browser_user: a
+2025-11-30 22:59:46,548 - app.agents.session_memory - INFO - Updating session for user browser_user: query
+2025-11-30 22:59:46,548 - app.agents.session_memory - INFO - Session updated for browser_user
+2025-11-30 22:59:46,548 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: started
+2025-11-30 22:59:46,549 - app.agents.embedding_agent - INFO - Generating query embedding (1 chars)
+2025-11-30 22:59:46,669 - app.agents.embedding_agent - ERROR - Query embedding generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0 [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerProjectPerModel-FreeTier"
+}
+]
+2025-11-30 22:59:46,670 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: success
+2025-11-30 22:59:46,670 - app.agents.orchestrator - INFO - [Storage] semantic_search: started
+2025-11-30 22:59:46,670 - app.models.storage - INFO - Searching articles for user browser_user
+2025-11-30 22:59:46,670 - app.models.storage - INFO - Retrieved 4 articles for user browser_user
+2025-11-30 22:59:46,671 - app.models.storage - WARNING - Zero embeddings detected for ed7ff3dd-aa2b-4b99-8200-94bc7643e3bc, using fallback similarity
+2025-11-30 22:59:46,671 - app.models.storage - WARNING - Zero embeddings detected for 60371681-70a7-4beb-adec-6d5f341bf2f8, using fallback similarity
+2025-11-30 22:59:46,671 - app.models.storage - WARNING - Zero embeddings detected for 287bfc0b-797b-4a74-b2db-e7fa5d101715, using fallback similarity
+2025-11-30 22:59:46,672 - app.models.storage - WARNING - Zero embeddings detected for 59615dfb-670f-4e68-82a9-b3111f49182e, using fallback similarity
+2025-11-30 22:59:46,672 - app.models.storage - INFO - Found 4 results, returning top 5
+2025-11-30 22:59:46,672 - app.agents.orchestrator - INFO - [Storage] semantic_search: success
+2025-11-30 22:59:46,672 - app.agents.session_memory - INFO - Generated context for browser_user
+2025-11-30 22:59:46,672 - app.agents.orchestrator - INFO - [LLMAgent] answer_query: started
+2025-11-30 22:59:46,672 - app.agents.llm_agent - INFO - Answering query: a
+2025-11-30 22:59:46,794 - app.agents.llm_agent - ERROR - Gemini query answering failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-30 22:59:46,794 - app.agents.orchestrator - INFO - [LLMAgent] answer_query: success
+2025-11-30 22:59:46,794 - app.agents.orchestrator - INFO - Search completed with 4 results
+2025-11-30 23:00:19,958 - app.agents.orchestrator - INFO - Initializing Orchestrator...
+2025-11-30 23:00:19,959 - app.agents.web_scraper - INFO - WebScraperAgent initialized
+2025-11-30 23:00:19,959 - app.agents.llm_agent - INFO - LLMAgent initialized with Gemini API
+2025-11-30 23:00:19,959 - app.agents.embedding_agent - INFO - Initializing Embedding Agent with Gemini: models/embedding-001
+2025-11-30 23:00:19,959 - app.agents.embedding_agent - INFO - EmbeddingAgent initialized with 768-dim embeddings
+2025-11-30 23:00:19,959 - app.agents.session_memory - INFO - SessionMemoryAgent initialized
+2025-11-30 23:00:19,959 - app.models.storage - INFO - Loaded 4 articles from storage
+2025-11-30 23:00:19,960 - app.models.storage - INFO - Loaded 4 embeddings from storage
+2025-11-30 23:00:19,960 - app.models.storage - INFO - ArticleStorage initialized with 4 articles
+2025-11-30 23:00:19,960 - app.agents.orchestrator - INFO - Orchestrator initialized successfully
+2025-11-30 23:05:13,370 - app.agents.orchestrator - INFO - Initializing Orchestrator...
+2025-11-30 23:05:13,370 - app.agents.web_scraper - INFO - WebScraperAgent initialized
+2025-11-30 23:05:13,370 - app.agents.llm_agent - INFO - LLMAgent initialized with Gemini API
+2025-11-30 23:05:13,370 - app.agents.embedding_agent - INFO - Initializing Embedding Agent with Gemini: models/embedding-001
+2025-11-30 23:05:13,371 - app.agents.embedding_agent - INFO - EmbeddingAgent initialized with 768-dim embeddings
+2025-11-30 23:05:13,371 - app.agents.session_memory - INFO - SessionMemoryAgent initialized
+2025-11-30 23:05:13,371 - app.models.storage - INFO - Loaded 4 articles from storage
+2025-11-30 23:05:13,371 - app.models.storage - INFO - Loaded 4 embeddings from storage
+2025-11-30 23:05:13,371 - app.models.storage - INFO - ArticleStorage initialized with 4 articles
+2025-11-30 23:05:13,371 - app.agents.orchestrator - INFO - Orchestrator initialized successfully
+2025-11-30 23:08:11,900 - app.agents.orchestrator - INFO - Initializing Orchestrator...
+2025-11-30 23:08:11,900 - app.agents.web_scraper - INFO - WebScraperAgent initialized
+2025-11-30 23:08:11,900 - app.agents.llm_agent - INFO - LLMAgent initialized with Gemini API
+2025-11-30 23:08:11,900 - app.agents.embedding_agent - INFO - Initializing Embedding Agent with Gemini: models/embedding-001
+2025-11-30 23:08:11,900 - app.agents.embedding_agent - INFO - EmbeddingAgent initialized with 768-dim embeddings
+2025-11-30 23:08:11,900 - app.agents.session_memory - INFO - SessionMemoryAgent initialized
+2025-11-30 23:08:11,900 - app.models.storage - INFO - Loaded 4 articles from storage
+2025-11-30 23:08:11,901 - app.models.storage - INFO - Loaded 4 embeddings from storage
+2025-11-30 23:08:11,901 - app.models.storage - INFO - ArticleStorage initialized with 4 articles
+2025-11-30 23:08:11,901 - app.agents.orchestrator - INFO - Orchestrator initialized successfully
+2025-11-30 23:08:19,783 - app.agents.orchestrator - INFO - Semantic search for user browser_user: ff
+2025-11-30 23:08:19,783 - app.agents.session_memory - INFO - Updating session for user browser_user: query
+2025-11-30 23:08:19,784 - app.agents.session_memory - INFO - Session updated for browser_user
+2025-11-30 23:08:19,784 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: started
+2025-11-30 23:08:19,784 - app.agents.embedding_agent - INFO - Generating query embedding (2 chars)
+2025-11-30 23:08:20,350 - app.agents.embedding_agent - ERROR - Query embedding generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0 [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerProjectPerModel-FreeTier"
+}
+]
+2025-11-30 23:08:20,350 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: success
+2025-11-30 23:08:20,350 - app.agents.orchestrator - INFO - [Storage] semantic_search: started
+2025-11-30 23:08:20,350 - app.models.storage - INFO - Searching articles for user browser_user
+2025-11-30 23:08:20,350 - app.models.storage - INFO - Retrieved 4 articles for user browser_user
+2025-11-30 23:08:20,350 - app.models.storage - WARNING - Zero embeddings detected for ed7ff3dd-aa2b-4b99-8200-94bc7643e3bc, using fallback similarity
+2025-11-30 23:08:20,350 - app.models.storage - WARNING - Zero embeddings detected for 60371681-70a7-4beb-adec-6d5f341bf2f8, using fallback similarity
+2025-11-30 23:08:20,351 - app.models.storage - WARNING - Zero embeddings detected for 287bfc0b-797b-4a74-b2db-e7fa5d101715, using fallback similarity
+2025-11-30 23:08:20,351 - app.models.storage - WARNING - Zero embeddings detected for 59615dfb-670f-4e68-82a9-b3111f49182e, using fallback similarity
+2025-11-30 23:08:20,351 - app.models.storage - INFO - Found 4 results, returning top 5
+2025-11-30 23:08:20,351 - app.agents.orchestrator - INFO - [Storage] semantic_search: success
+2025-11-30 23:08:20,351 - app.agents.session_memory - INFO - Generated context for browser_user
+2025-11-30 23:08:20,351 - app.agents.orchestrator - INFO - [LLMAgent] answer_query: started
+2025-11-30 23:08:20,351 - app.agents.llm_agent - INFO - Answering query: ff
+2025-11-30 23:08:20,474 - app.agents.llm_agent - ERROR - Gemini query answering failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-30 23:08:20,475 - app.agents.orchestrator - INFO - [LLMAgent] answer_query: success
+2025-11-30 23:08:20,475 - app.agents.orchestrator - INFO - Search completed with 4 results
+2025-11-30 23:09:07,547 - app.agents.orchestrator - INFO - Initializing Orchestrator...
+2025-11-30 23:09:07,548 - app.agents.web_scraper - INFO - WebScraperAgent initialized
+2025-11-30 23:09:07,548 - app.agents.llm_agent - INFO - LLMAgent initialized with Gemini API
+2025-11-30 23:09:07,548 - app.agents.embedding_agent - INFO - Initializing Embedding Agent with Gemini: models/embedding-001
+2025-11-30 23:09:07,548 - app.agents.embedding_agent - INFO - EmbeddingAgent initialized with 768-dim embeddings
+2025-11-30 23:09:07,548 - app.agents.session_memory - INFO - SessionMemoryAgent initialized
+2025-11-30 23:09:07,548 - app.models.storage - INFO - ArticleStorage initialized with 0 articles
+2025-11-30 23:09:07,548 - app.agents.orchestrator - INFO - Orchestrator initialized successfully
+2025-11-30 23:09:58,700 - app.agents.orchestrator - INFO - Semantic search for user browser_user: dqsd
+2025-11-30 23:09:58,701 - app.agents.session_memory - INFO - Updating session for user browser_user: query
+2025-11-30 23:09:58,701 - app.agents.session_memory - INFO - Session updated for browser_user
+2025-11-30 23:09:58,701 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: started
+2025-11-30 23:09:58,701 - app.agents.embedding_agent - INFO - Generating query embedding (4 chars)
+2025-11-30 23:09:59,299 - app.agents.embedding_agent - ERROR - Query embedding generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0 [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerProjectPerModel-FreeTier"
+}
+]
+2025-11-30 23:09:59,299 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: success
+2025-11-30 23:09:59,299 - app.agents.orchestrator - INFO - [Storage] semantic_search: started
+2025-11-30 23:09:59,299 - app.models.storage - INFO - Searching articles for user browser_user
+2025-11-30 23:09:59,299 - app.models.storage - INFO - Retrieved 0 articles for user browser_user
+2025-11-30 23:09:59,299 - app.agents.orchestrator - INFO - [Storage] semantic_search: success
+2025-11-30 23:09:59,299 - app.agents.session_memory - INFO - Generated context for browser_user
+2025-11-30 23:09:59,299 - app.agents.orchestrator - INFO - Search completed with 0 results
+2025-11-30 23:10:02,425 - app.agents.orchestrator - INFO - Processing URL for user browser_user: https://www.vox.com/future-perfect/470491/extreme-poverty-sub-saharan-africa-world-bank-conflict-climate-change
+2025-11-30 23:10:02,425 - app.agents.orchestrator - INFO - [WebScraperAgent] scrape_url: started
+2025-11-30 23:10:02,425 - app.agents.web_scraper - INFO - Scraping URL: https://www.vox.com/future-perfect/470491/extreme-poverty-sub-saharan-africa-world-bank-conflict-climate-change
+2025-11-30 23:10:02,896 - app.agents.web_scraper - INFO - Successfully scraped https://www.vox.com/future-perfect/470491/extreme-poverty-sub-saharan-africa-world-bank-conflict-climate-change using newspaper3k
+2025-11-30 23:10:02,896 - app.agents.orchestrator - INFO - [WebScraperAgent] scrape_url: success
+2025-11-30 23:10:02,896 - app.agents.orchestrator - INFO - [LLMAgent] summarize: started
+2025-11-30 23:10:02,896 - app.agents.llm_agent - INFO - Summarizing text (4749 chars)
+2025-11-30 23:10:03,018 - app.agents.llm_agent - ERROR - Gemini summarization failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-30 23:10:03,018 - app.agents.llm_agent - INFO - Summary generated using fallback method
+2025-11-30 23:10:03,018 - app.agents.orchestrator - INFO - [LLMAgent] summarize: success
+2025-11-30 23:10:03,018 - app.agents.orchestrator - INFO - [LLMAgent] generate_tags: started
+2025-11-30 23:10:03,018 - app.agents.llm_agent - INFO - Generating tags
+2025-11-30 23:10:03,136 - app.agents.llm_agent - ERROR - Gemini tag generation failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-30 23:10:03,137 - app.agents.llm_agent - INFO - Generated 5 tags using fallback method
+2025-11-30 23:10:03,137 - app.agents.orchestrator - INFO - [LLMAgent] generate_tags: success
+2025-11-30 23:10:03,137 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_embedding: started
+2025-11-30 23:10:03,137 - app.agents.embedding_agent - INFO - Generating embedding for text (518 chars)
+2025-11-30 23:10:03,268 - app.agents.embedding_agent - ERROR - Embedding generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0 [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier"
+}
+]
+2025-11-30 23:10:03,268 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_embedding: success
+2025-11-30 23:10:03,268 - app.agents.orchestrator - INFO - [Storage] store_article: started
+2025-11-30 23:10:03,269 - app.models.storage - INFO - Saved 1 articles and 1 embeddings
+2025-11-30 23:10:03,269 - app.models.storage - INFO - Stored article bfe37e14-483d-4aa2-bafb-140c0925ebb0 for user browser_user
+2025-11-30 23:10:03,269 - app.agents.orchestrator - INFO - [Storage] store_article: success
+2025-11-30 23:10:03,269 - app.agents.orchestrator - INFO - [SessionMemoryAgent] update_session: started
+2025-11-30 23:10:03,269 - app.agents.session_memory - INFO - Updating session for user browser_user: url_processed
+2025-11-30 23:10:03,270 - app.agents.session_memory - INFO - Session updated for browser_user
+2025-11-30 23:10:03,270 - app.agents.orchestrator - INFO - [SessionMemoryAgent] update_session: success
+2025-11-30 23:10:03,270 - app.agents.orchestrator - INFO - Successfully processed URL https://www.vox.com/future-perfect/470491/extreme-poverty-sub-saharan-africa-world-bank-conflict-climate-change -> article bfe37e14-483d-4aa2-bafb-140c0925ebb0
+2025-11-30 23:10:13,512 - app.models.storage - INFO - Saved 0 articles and 0 embeddings
+2025-11-30 23:10:13,512 - app.models.storage - INFO - Deleted article bfe37e14-483d-4aa2-bafb-140c0925ebb0
+2025-11-30 23:10:15,853 - app.agents.orchestrator - INFO - Semantic search for user browser_user: g
+2025-11-30 23:10:15,853 - app.agents.session_memory - INFO - Updating session for user browser_user: query
+2025-11-30 23:10:15,853 - app.agents.session_memory - INFO - Session updated for browser_user
+2025-11-30 23:10:15,853 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: started
+2025-11-30 23:10:15,854 - app.agents.embedding_agent - INFO - Generating query embedding (1 chars)
+2025-11-30 23:10:15,975 - app.agents.embedding_agent - ERROR - Query embedding generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0 [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier"
+}
+]
+2025-11-30 23:10:15,975 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: success
+2025-11-30 23:10:15,975 - app.agents.orchestrator - INFO - [Storage] semantic_search: started
+2025-11-30 23:10:15,975 - app.models.storage - INFO - Searching articles for user browser_user
+2025-11-30 23:10:15,975 - app.models.storage - INFO - Retrieved 0 articles for user browser_user
+2025-11-30 23:10:15,975 - app.agents.orchestrator - INFO - [Storage] semantic_search: success
+2025-11-30 23:10:15,975 - app.agents.session_memory - INFO - Generated context for browser_user
+2025-11-30 23:10:15,975 - app.agents.orchestrator - INFO - Search completed with 0 results
+2025-11-30 23:10:18,962 - app.agents.orchestrator - INFO - Processing URL for user browser_user: https://www.vox.com/future-perfect/470491/extreme-poverty-sub-saharan-africa-world-bank-conflict-climate-change
+2025-11-30 23:10:18,962 - app.agents.orchestrator - INFO - [WebScraperAgent] scrape_url: started
+2025-11-30 23:10:18,962 - app.agents.web_scraper - INFO - Scraping URL: https://www.vox.com/future-perfect/470491/extreme-poverty-sub-saharan-africa-world-bank-conflict-climate-change
+2025-11-30 23:10:19,416 - app.agents.web_scraper - INFO - Successfully scraped https://www.vox.com/future-perfect/470491/extreme-poverty-sub-saharan-africa-world-bank-conflict-climate-change using newspaper3k
+2025-11-30 23:10:19,417 - app.agents.orchestrator - INFO - [WebScraperAgent] scrape_url: success
+2025-11-30 23:10:19,417 - app.agents.orchestrator - INFO - [LLMAgent] summarize: started
+2025-11-30 23:10:19,417 - app.agents.llm_agent - INFO - Summarizing text (4749 chars)
+2025-11-30 23:10:19,552 - app.agents.llm_agent - ERROR - Gemini summarization failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-30 23:10:19,552 - app.agents.llm_agent - INFO - Summary generated using fallback method
+2025-11-30 23:10:19,552 - app.agents.orchestrator - INFO - [LLMAgent] summarize: success
+2025-11-30 23:10:19,552 - app.agents.orchestrator - INFO - [LLMAgent] generate_tags: started
+2025-11-30 23:10:19,552 - app.agents.llm_agent - INFO - Generating tags
+2025-11-30 23:10:19,662 - app.agents.llm_agent - ERROR - Gemini tag generation failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-30 23:10:19,662 - app.agents.llm_agent - INFO - Generated 5 tags using fallback method
+2025-11-30 23:10:19,662 - app.agents.orchestrator - INFO - [LLMAgent] generate_tags: success
+2025-11-30 23:10:19,662 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_embedding: started
+2025-11-30 23:10:19,663 - app.agents.embedding_agent - INFO - Generating embedding for text (518 chars)
+2025-11-30 23:10:19,784 - app.agents.embedding_agent - ERROR - Embedding generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0 [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerProjectPerModel-FreeTier"
+}
+]
+2025-11-30 23:10:19,785 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_embedding: success
+2025-11-30 23:10:19,785 - app.agents.orchestrator - INFO - [Storage] store_article: started
+2025-11-30 23:10:19,785 - app.models.storage - INFO - Saved 1 articles and 1 embeddings
+2025-11-30 23:10:19,786 - app.models.storage - INFO - Stored article 123e7fe2-bc41-488d-b7fe-27db1a6d2b09 for user browser_user
+2025-11-30 23:10:19,786 - app.agents.orchestrator - INFO - [Storage] store_article: success
+2025-11-30 23:10:19,786 - app.agents.orchestrator - INFO - [SessionMemoryAgent] update_session: started
+2025-11-30 23:10:19,786 - app.agents.session_memory - INFO - Updating session for user browser_user: url_processed
+2025-11-30 23:10:19,786 - app.agents.session_memory - INFO - Session updated for browser_user
+2025-11-30 23:10:19,786 - app.agents.orchestrator - INFO - [SessionMemoryAgent] update_session: success
+2025-11-30 23:10:19,786 - app.agents.orchestrator - INFO - Successfully processed URL https://www.vox.com/future-perfect/470491/extreme-poverty-sub-saharan-africa-world-bank-conflict-climate-change -> article 123e7fe2-bc41-488d-b7fe-27db1a6d2b09
+2025-11-30 23:10:23,162 - app.agents.orchestrator - INFO - Semantic search for user browser_user: g
+2025-11-30 23:10:23,162 - app.agents.session_memory - INFO - Updating session for user browser_user: query
+2025-11-30 23:10:23,162 - app.agents.session_memory - INFO - Session updated for browser_user
+2025-11-30 23:10:23,162 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: started
+2025-11-30 23:10:23,162 - app.agents.embedding_agent - INFO - Generating query embedding (1 chars)
+2025-11-30 23:10:23,281 - app.agents.embedding_agent - ERROR - Query embedding generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0 [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerProjectPerModel-FreeTier"
+}
+]
+2025-11-30 23:10:23,281 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: success
+2025-11-30 23:10:23,281 - app.agents.orchestrator - INFO - [Storage] semantic_search: started
+2025-11-30 23:10:23,281 - app.models.storage - INFO - Searching articles for user browser_user
+2025-11-30 23:10:23,281 - app.models.storage - INFO - Retrieved 1 articles for user browser_user
+2025-11-30 23:10:23,282 - app.models.storage - WARNING - Zero embeddings detected for 123e7fe2-bc41-488d-b7fe-27db1a6d2b09, using fallback similarity
+2025-11-30 23:10:23,282 - app.models.storage - INFO - Found 1 results, returning top 5
+2025-11-30 23:10:23,282 - app.agents.orchestrator - INFO - [Storage] semantic_search: success
+2025-11-30 23:10:23,282 - app.agents.session_memory - INFO - Generated context for browser_user
+2025-11-30 23:10:23,282 - app.agents.orchestrator - INFO - [LLMAgent] answer_query: started
+2025-11-30 23:10:23,282 - app.agents.llm_agent - INFO - Answering query: g
+2025-11-30 23:10:23,397 - app.agents.llm_agent - ERROR - Gemini query answering failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-30 23:10:23,397 - app.agents.orchestrator - INFO - [LLMAgent] answer_query: success
+2025-11-30 23:10:23,398 - app.agents.orchestrator - INFO - Search completed with 1 results
+2025-11-30 23:10:25,707 - app.agents.orchestrator - INFO - Semantic search for user browser_user: g
+2025-11-30 23:10:25,707 - app.agents.session_memory - INFO - Updating session for user browser_user: query
+2025-11-30 23:10:25,707 - app.agents.session_memory - INFO - Session updated for browser_user
+2025-11-30 23:10:25,707 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: started
+2025-11-30 23:10:25,707 - app.agents.embedding_agent - INFO - Generating query embedding (1 chars)
+2025-11-30 23:10:25,823 - app.agents.embedding_agent - ERROR - Query embedding generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0 [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerProjectPerModel-FreeTier"
+}
+]
+2025-11-30 23:10:25,824 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: success
+2025-11-30 23:10:25,824 - app.agents.orchestrator - INFO - [Storage] semantic_search: started
+2025-11-30 23:10:25,824 - app.models.storage - INFO - Searching articles for user browser_user
+2025-11-30 23:10:25,824 - app.models.storage - INFO - Retrieved 1 articles for user browser_user
+2025-11-30 23:10:25,824 - app.models.storage - WARNING - Zero embeddings detected for 123e7fe2-bc41-488d-b7fe-27db1a6d2b09, using fallback similarity
+2025-11-30 23:10:25,824 - app.models.storage - INFO - Found 1 results, returning top 5
+2025-11-30 23:10:25,824 - app.agents.orchestrator - INFO - [Storage] semantic_search: success
+2025-11-30 23:10:25,824 - app.agents.session_memory - INFO - Generated context for browser_user
+2025-11-30 23:10:25,824 - app.agents.orchestrator - INFO - [LLMAgent] answer_query: started
+2025-11-30 23:10:25,824 - app.agents.llm_agent - INFO - Answering query: g
+2025-11-30 23:10:25,944 - app.agents.llm_agent - ERROR - Gemini query answering failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-30 23:10:25,944 - app.agents.orchestrator - INFO - [LLMAgent] answer_query: success
+2025-11-30 23:10:25,944 - app.agents.orchestrator - INFO - Search completed with 1 results
+2025-11-30 23:10:26,694 - app.agents.orchestrator - INFO - Semantic search for user browser_user: g
+2025-11-30 23:10:26,694 - app.agents.session_memory - INFO - Updating session for user browser_user: query
+2025-11-30 23:10:26,694 - app.agents.session_memory - INFO - Session updated for browser_user
+2025-11-30 23:10:26,694 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: started
+2025-11-30 23:10:26,695 - app.agents.embedding_agent - INFO - Generating query embedding (1 chars)
+2025-11-30 23:10:26,812 - app.agents.embedding_agent - ERROR - Query embedding generation failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0 [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier"
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/embed_content_free_tier_requests"
+  quota_id: "EmbedContentRequestsPerDayPerProjectPerModel-FreeTier"
+}
+]
+2025-11-30 23:10:26,812 - app.agents.orchestrator - INFO - [EmbeddingAgent] generate_query_embedding: success
+2025-11-30 23:10:26,813 - app.agents.orchestrator - INFO - [Storage] semantic_search: started
+2025-11-30 23:10:26,813 - app.models.storage - INFO - Searching articles for user browser_user
+2025-11-30 23:10:26,813 - app.models.storage - INFO - Retrieved 1 articles for user browser_user
+2025-11-30 23:10:26,813 - app.models.storage - WARNING - Zero embeddings detected for 123e7fe2-bc41-488d-b7fe-27db1a6d2b09, using fallback similarity
+2025-11-30 23:10:26,813 - app.models.storage - INFO - Found 1 results, returning top 5
+2025-11-30 23:10:26,813 - app.agents.orchestrator - INFO - [Storage] semantic_search: success
+2025-11-30 23:10:26,813 - app.agents.session_memory - INFO - Generated context for browser_user
+2025-11-30 23:10:26,813 - app.agents.orchestrator - INFO - [LLMAgent] answer_query: started
+2025-11-30 23:10:26,813 - app.agents.llm_agent - INFO - Answering query: g
+2025-11-30 23:10:26,919 - app.agents.llm_agent - ERROR - Gemini query answering failed: 404 models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+2025-11-30 23:10:26,919 - app.agents.orchestrator - INFO - [LLMAgent] answer_query: success
+2025-11-30 23:10:26,919 - app.agents.orchestrator - INFO - Search completed with 1 results

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Concierge</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      width: 420px; min-height: 600px;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+    .container { display: flex; flex-direction: column; height: 100%; }
+    .header {
+      background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(10px);
+      color: white; padding: 20px; display: flex;
+      align-items: center; justify-content: space-between;
+    }
+    .header h1 { font-size: 18px; font-weight: 700; }
+    .header p { font-size: 11px; opacity: 0.9; }
+    .tabs { display: flex; background: rgba(255, 255, 255, 0.2); }
+    .tab {
+      flex: 1; padding: 12px; background: none; border: none;
+      color: white; font-size: 14px; cursor: pointer; transition: all 0.3s;
+    }
+    .tab.active { background: white; color: #667eea; font-weight: 600; }
+    .content { padding: 20px; flex: 1; overflow-y: auto; background: white; }
+    .tab-content { display: none; }
+    .tab-content.active { display: block; }
+    .card {
+      background: #f9fafb; border-radius: 12px; padding: 16px;
+      margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    }
+    .card-title { font-size: 12px; font-weight: 600; color: #666; margin-bottom: 8px; }
+    .url-display { font-size: 12px; color: #333; font-weight: 500; margin-bottom: 4px; }
+    .url-text { font-size: 11px; color: #999; line-height: 1.4; }
+    .btn-primary {
+      width: 100%; padding: 14px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white; border: none; border-radius: 8px;
+      font-size: 14px; font-weight: 600; cursor: pointer;
+    }
+    .search-box { display: flex; gap: 8px; margin-bottom: 16px; }
+    .search-input { flex: 1; padding: 10px; border: 1px solid #ddd; border-radius: 8px; font-size: 13px; }
+    .btn-search { padding: 10px 16px; background: #667eea; color: white; border: none; border-radius: 8px; cursor: pointer; }
+    .status-message { padding: 12px; border-radius: 8px; font-size: 13px; margin-bottom: 16px; display: none; }
+    .status-message.show { display: block; }
+    .status-message.success { background: #d1fae5; color: #065f46; }
+    .status-message.error { background: #fee2e2; color: #991b1b; }
+    .article-item { background: white; border-radius: 8px; padding: 12px; margin-bottom: 12px; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); }
+    .article-title { font-size: 13px; font-weight: 600; color: #667eea; margin-bottom: 6px; text-decoration: none; display: block; }
+    .article-summary { font-size: 12px; color: #666; line-height: 1.4; margin-bottom: 8px; }
+    .article-tags { display: flex; gap: 6px; flex-wrap: wrap; }
+    .tag { font-size: 11px; padding: 4px 8px; background: #f3f4f6; color: #667eea; border-radius: 4px; }
+    .empty-state { text-align: center; padding: 40px 20px; color: #666; }
+    .info-box {
+      background: rgba(102, 126, 234, 0.05); padding: 12px; border-radius: 8px;
+      font-size: 11px; color: #666; line-height: 1.5; border-left: 3px solid #667eea;
+    }
+    .info-box ul { margin: 8px 0 0 20px; }
+    .footer {
+      padding: 16px; background: rgba(102, 126, 234, 0.1);
+      text-align: center; color: #667eea; font-size: 11px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div>
+        <h1>🧠 AI Concierge</h1>
+        <p>Multi-Agent Knowledge System</p>
+      </div>
+      <div style="font-size: 24px;">✨</div>
+    </div>
+
+    <div class="tabs">
+      <button class="tab active" data-tab="save">💾 Save</button>
+      <button class="tab" data-tab="search">🔍 Search</button>
+      <button class="tab" data-tab="history">🕐 History</button>
+    </div>
+
+    <div class="content">
+      <div class="tab-content active" id="save-tab">
+        <div class="card">
+          <div class="card-title">Current Page</div>
+          <div class="url-display" id="current-title">Loading...</div>
+          <div class="url-text" id="current-url">Loading...</div>
+        </div>
+        <button class="btn-primary" id="save-btn">💾 Save to AI Knowledge Base</button>
+        <div class="status-message" id="status-message"></div>
+        <div class="info-box">
+          <strong>🤖 What happens:</strong>
+          <ul>
+            <li>Web Scraper extracts content</li>
+            <li>LLM (Gemini) summarizes & tags</li>
+            <li>Embedding Agent creates vectors</li>
+            <li>Stored for semantic search</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tab-content" id="search-tab">
+        <div class="card">
+          <div class="search-box">
+            <input type="text" class="search-input" id="search-input" placeholder="Search your knowledge base...">
+            <button class="btn-search" id="search-btn">🔍</button>
+          </div>
+        </div>
+        <div id="search-results">
+          <div class="empty-state">
+            <div style="font-size: 48px; opacity: 0.5;">🔍</div>
+            <p>Search your saved articles</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="history-tab">
+        <div id="history-list">
+          <div class="empty-state">
+            <div style="font-size: 48px; opacity: 0.5;">📚</div>
+            <p>No saved articles yet</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p><strong>Powered by Multi-Agent AI</strong></p>
+      <p style="opacity: 0.7; margin-top: 4px;">User: <span id="user-id">browser_user</span></p>
+    </div>
+  </div>
+  <script src="popup-script.js"></script>
+</body>
+</html>

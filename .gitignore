@@ -1,0 +1,98 @@
+# Ignore Python cache# Ignore Python cache
+
+__pycache__/__pycache__/
+
+*.py[cod]*.py[cod]
+
+*$py.class*$py.class
+
+*.so*.so
+
+
+
+# Virtual environment# Virtual environment
+
+venv/venv/
+
+env/env/
+
+ENV/ENV/
+
+
+
+# IDE# IDE
+
+.vscode/.vscode/
+
+.idea/.idea/
+
+*.swp*.swp
+
+*.swo*.swo
+
+
+
+# Environment variables# Environment variables
+
+.env.env
+
+
+
+# Data files# Data files
+
+app/data/*.jsonapp/data/*.json
+
+app/data/*.npyapp/data/*.npy
+
+app/data/logs/*.logapp/data/logs/*.log
+
+
+
+# OS# OS
+
+.DS_Store.DS_Store
+
+Thumbs.dbThumbs.db
+
+
+
+# Distribution# Distribution
+
+dist/dist/
+
+build/build/
+
+*.egg-info/*.egg-info/
+
+
+
+# Extension build artifacts# Extension build artifacts
+
+extension/node_modules/extension/node_modules/
+
+extension/dist/extension/dist/
+
+extension/build/extension/build/
+
+
+
+# Testing# Testing
+
+.pytest_cache/.pytest_cache/
+
+.coverage.coverage
+
+htmlcov/htmlcov/
+
+
+
+# Large ML model binaries (NOT app/models/ which contains Python code!)# Large ML model binaries (NOT app/models/ which contains Python code!)
+
+/models//models/
+
+*.bin*.bin
+
+*.pt*.pt
+
+*.pth*.pth
+
