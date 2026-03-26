@@ -1,53 +1,41 @@
-# AI Concierge Browser Extension
+# Saved Insights Browser Extension
 
-A Chrome extension that connects to the Multi-Agent AI Concierge backend to save, search, and manage web articles with AI-powered summarization and semantic search.
+A Chrome extension that connects to the Saved Insights backend to save, search, and manage web articles with AI-powered summarization and semantic search.
 
-## 🌟 Features
+## Features
 
-- **📝 One-Click Article Saving**: Save any webpage with automatic AI summarization and tagging
-- **🔍 Semantic Search**: Find articles using natural language queries
-- **📚 Article Management**: View history and delete articles you no longer need
-- **🚫 Duplicate Prevention**: Automatically prevents saving the same URL twice
-- **💜 Beautiful UI**: Purple gradient design with smooth animations
-- **🔄 Real-time Sync**: Changes sync between extension and backend immediately
+- Save webpages with automatic summarization and tagging
+- Semantic search over saved articles using natural language queries
+- View article history and manage saved content
+- Prevents duplicate saves of the same URL
+- Real-time sync between extension and backend
 
-## 📦 Installation
+## Installation
 
 1. Open Chrome and navigate to `chrome://extensions/`
-2. Enable **"Developer mode"** in the top right corner
-3. Click **"Load unpacked"**
+2. Enable "Developer mode" in the top right corner
+3. Click "Load unpacked"
 4. Select the `extension/` folder from this project
-5. The AI Concierge icon should appear in your browser toolbar
+5. The extension icon will appear in your browser toolbar
 
-## 🚀 Usage
+## Usage
 
 ### Save Tab
 
 1. Navigate to any article or webpage you want to save
-2. Click the AI Concierge extension icon
-3. Click **"Save & Analyze"** button
-4. Wait for the AI to process (scrape → summarize → tag → embed)
-5. Success! Article is now saved and searchable
-
-**What happens behind the scenes:**
-
-- Web Scraper Agent extracts clean content
-- LLM Agent generates summary and tags
-- Embedding Agent creates vector embeddings
-- Article is stored with metadata
+2. Click the extension icon
+3. Click "Save & Analyze" button
+4. Wait for processing (the backend will scrape, summarize, tag, and generate embeddings)
+5. Article is now saved and searchable
 
 ### Search Tab
 
 1. Click the extension icon
-2. Switch to the **Search** tab
+2. Switch to the Search tab
 3. Enter a natural language query (e.g., "articles about climate change")
-4. View results with summaries and tags
-5. Click any result to open the original article in a new tab
+4. View results ranked by relevance with summaries and tags
+5. Click any result to open the original article
 
-**Search is powered by:**
-
-- Vector similarity search using embeddings
-- Session memory for personalized results
 - AI-generated context summaries
 
 ### History Tab
