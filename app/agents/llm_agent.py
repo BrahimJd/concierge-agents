@@ -1,8 +1,3 @@
-"""
-LLM Agent: Handles summarization, tagging, and conversational Q&A.
-Uses Google Gemini API for advanced language understanding.
-Design choice: Use Gemini for strong summarization and context awareness.
-"""
 import os
 import logging
 from typing import List, Dict, Optional

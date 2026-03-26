@@ -1,10 +1,3 @@
-"""
-FastAPI Multi-Agent Concierge System
-
-Provides endpoints for URL submission, semantic search, and observability.
-Orchestrates multiple AI agents for web content extraction, summarization, and retrieval.
-"""
-
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse

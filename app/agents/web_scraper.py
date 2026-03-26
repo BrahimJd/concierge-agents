@@ -1,7 +1,3 @@
-"""
-Web Scraper Agent: Extracts article content from URLs.
-Uses newspaper3k for robust article extraction and BeautifulSoup as fallback.
-"""
 import requests
 from bs4 import BeautifulSoup
 from newspaper import Article
@@ -24,7 +20,7 @@ class WebScraperAgent:
         })
         logger.info("WebScraperAgent initialized")
     
-    async def scrape(self, url: str) -> Dict[str, any]:
+    async def scrape(self, url: str) -> Dict:
         """
         Scrape content from URL and return structured data.
         

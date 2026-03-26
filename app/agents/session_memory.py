@@ -1,8 +1,3 @@
-"""
-Session Memory Agent: Maintains per-user context for personalized experience.
-Tracks user interactions, preferences, and conversation history.
-Design choice: In-memory storage with optional persistence for demo purposes.
-"""
 import logging
 from typing import Dict, List, Optional
 from datetime import datetime

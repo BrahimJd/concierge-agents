@@ -1,8 +1,3 @@
-"""
-Embedding Agent: Generates vector embeddings using Gemini API.
-Design choice: Using Gemini embeddings for consistency, no heavy dependencies like PyTorch.
-Gemini's embedding-001 model provides 768-dimensional embeddings optimized for semantic search.
-"""
 import logging
 import numpy as np
 from typing import List, Dict

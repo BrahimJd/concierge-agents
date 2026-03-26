@@ -1,7 +1,3 @@
-"""
-Pydantic schemas for request/response validation.
-Ensures type safety and automatic API documentation.
-"""
 from pydantic import BaseModel, HttpUrl
 from typing import List, Optional, Dict, Any
 from datetime import datetime

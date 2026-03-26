@@ -1,8 +1,3 @@
-"""
-Orchestrator: Coordinates all agents and manages workflow.
-Central coordination point for multi-agent system.
-Design choice: Async workflow with comprehensive logging for observability.
-"""
 import logging
 from datetime import datetime
 from typing import Dict, List

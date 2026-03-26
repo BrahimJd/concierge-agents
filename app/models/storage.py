@@ -1,8 +1,3 @@
-"""
-Storage Module: Manages metadata and vector embeddings storage.
-Design choice: In-memory storage with JSON persistence for demo purposes.
-For production, consider vector databases like Pinecone, Weaviate, or ChromaDB.
-"""
 import json
 import logging
 import numpy as np

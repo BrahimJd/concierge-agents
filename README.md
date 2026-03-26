@@ -17,7 +17,7 @@ The system uses five specialized agents coordinated by an orchestrator:
 
 1. **Web Scraper** - Extracts text from URLs using newspaper3k and BeautifulSoup
 2. **LLM Agent** - Summarizes articles and generates tags using Google Gemini
-3. **Embedding Agent** - Creates vector embeddings with sentence-transformers
+3. **Embedding Agent** - Creates 768-dimensional vector embeddings using Gemini's embedding model
 4. **Session Memory** - Maintains per-user context and interaction history
 5. **Orchestrator** - Coordinates workflow, handles errors, and logs all operations
 
